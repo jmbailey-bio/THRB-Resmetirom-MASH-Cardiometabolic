@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Thyroid Hormone Receptor Beta Agonism in MASH: Hepatic Versus Cardiac Transcriptomics, FAERS Safety, and Isoform Selectivity"
+message: "If you use this software, dataset, or preprint, please cite it as below."
+type: software
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+    affiliation: Independent Researcher
+date-released: "2026-12-07"
+version: "1.0.0"
+doi: "10.5281/zenodo.24947013"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/THRB-Resmetirom-MASH-Cardiometabolic"
+keywords:
+  - THRB
+  - THRA
+  - resmetirom
+  - MASH
+  - FAERS
+  - transcriptomics
+  - Shrake-Rupley SASA
+  - RDKit
