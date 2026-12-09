@@ -3,8 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947013.svg)](https://doi.org/10.5281/zenodo.24947013)
-[![Verified Reproducible](https://img.shields.io/badge/Verified-Reproducible-16a34a.svg)](PROOF_CERTIFICATE.json)
-[![CI Verify](https://github.com/jmbailey-bio/THRB-Resmetirom-MASH-Cardiometabolic/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/THRB-Resmetirom-MASH-Cardiometabolic/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/THRB-Resmetirom-MASH-Cardiometabolic/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/THRB-Resmetirom-MASH-Cardiometabolic/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey (Independent Researcher, ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
@@ -16,7 +15,7 @@ Passed internal AI review (2026-12-07).
 
 ## Overview
 
-This repository provides a reproducible four-pillar empirical investigation of selective thyroid hormone receptor beta (`THRB`) agonism in metabolic dysfunction-associated steatohepatitis (MASH), spanning Open Targets genetics, zero-overlap hepatic versus cardiac human transcriptomics, 2025–2026 official FDA FAERS pharmacovigilance, ten-structure dual-isoform (`THRB` vs. `THRA`) 1,000-point X-ray Shrake–Rupley SASA ablation, and rigid-crystal analog screening with mandatory same-isoform controls.
+This repository provides a four-pillar empirical investigation of selective thyroid hormone receptor beta (`THRB`) agonism in metabolic dysfunction-associated steatohepatitis (MASH), spanning Open Targets genetics, zero-overlap hepatic versus cardiac human transcriptomics, 2025–2026 official FDA FAERS pharmacovigilance, ten-structure dual-isoform (`THRB` vs. `THRA`) 1,000-point X-ray Shrake–Rupley SASA ablation, and rigid-crystal analog screening with mandatory same-isoform controls.
 
 ### Headline Empirical Findings
 
