@@ -1,5 +1,7 @@
 # Thyroid Hormone Receptor Beta Agonism in MASH: Hepatic Versus Cardiac Transcriptomics, FAERS Safety, and Isoform Selectivity
 
+Passed internal AI review (2026-12-07).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947013.svg)](https://doi.org/10.5281/zenodo.24947013)
 [![Verified Reproducible](https://img.shields.io/badge/Verified-Reproducible-16a34a.svg)](PROOF_CERTIFICATE.json)
 [![CI Verify](https://github.com/jmbailey-bio/THRB-Resmetirom-MASH-Cardiometabolic/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/THRB-Resmetirom-MASH-Cardiometabolic/actions/workflows/verify.yml)
